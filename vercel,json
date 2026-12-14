@@ -1,12 +1,22 @@
 {
   "redirects": [
     {
-      "source": "/(?i:source)",
+      "source": "/source",
       "destination": "https://drive.google.com/drive/folders/1cswUj3RAR3JC0qX8vM_6inLMldJOkrYD?usp=drive_link",
       "permanent": false
     },
     {
-      "source": "/(?i:prototype)",
+      "source": "/Source",
+      "destination": "https://drive.google.com/drive/folders/1cswUj3RAR3JC0qX8vM_6inLMldJOkrYD?usp=drive_link",
+      "permanent": false
+    },
+    {
+      "source": "/prototype",
+      "destination": "https://smartattend-red.vercel.app",
+      "permanent": false
+    },
+    {
+      "source": "/Prototype",
       "destination": "https://smartattend-red.vercel.app",
       "permanent": false
     }
