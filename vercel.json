@@ -1,1 +1,15 @@
 
+{
+  "redirects": [
+    {
+      "source": "/(source|Source)/?",
+      "destination": "https://drive.google.com/drive/folders/1cswUj3RAR3JC0qX8vM_6inLMldJOkrYD?usp=drive_link",
+      "permanent": false
+    },
+    {
+      "source": "/(prototype|Prototype)/?",
+      "destination": "https://smartattend-red.vercel.app",
+      "permanent": false
+    }
+  ]
+}
